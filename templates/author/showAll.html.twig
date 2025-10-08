@@ -1,0 +1,16 @@
+<h1>liste authors </h1>
+
+<table>
+<tr>
+<td>username</td>
+<td>email</td>
+<td>actions</td>
+</tr>
+{% for author in list  %}
+<tr>
+<td>{{author.username}}</td>
+<td>{{author.email}}</td>
+<td>Update , delete , details</td>
+</tr>
+{% endfor %}
+</table>s
