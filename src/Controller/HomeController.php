@@ -29,7 +29,7 @@ public function contat($tel):response{
 
 #[Route('/bienvenue',name:'bienvenu')]
 public function show():response{
-    return new Response(conetent:'bienvenue');
+    return new Response(content:'bienvenue');
 }
 
 

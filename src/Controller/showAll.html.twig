@@ -1,0 +1,27 @@
+ <center> <h1>liste authors </h1> </center>
+
+<center>
+<table border="1" >
+    <thead style="background-color: #f2f2f2;">
+        <tr>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for i in list %}
+        <tr>
+            <td>{{ i.username }}</td>
+            <td>{{ i.email }}</td>
+           <td>
+    <a href="{{ path('edit_author', {id: i.id}) }}">Edit</a> |
+<a href="{{ path('delete_author', {id: i.id}) }}" onclick="return confirm('Voulez-vous vraiment supprimer cet auteur ?');">Delete</a>
+    <a href="#">Details</a>
+</td>
+
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</center>

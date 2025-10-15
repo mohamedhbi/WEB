@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Détails de l'auteur{% endblock %}
+
+{% block body %}
+    <h1 style="text-align: center; margin: 20px 0;">Détails de l'auteur</h1>
+
+    <div style="text-align: center;">
+        <img src="{{ asset(author.picture) }}" alt="{{ author.username }}" width="150" style="border-radius: 10px; margin-bottom: 20px;">
+        <p><strong>Nom :</strong> {{ author.username|upper }}</p>
+        <p><strong>Email :</strong> {{ author.email }}</p>
+        <p><strong>Nombre de livres :</strong> {{ author.nb_books }}</p>
+    </div>
+
+    <p style="text-align: center; margin-top: 20px;">
+        <a href="{{ path('app_authors') }}">← Retour à la liste des auteurs</a>
+    </p>
+{% endblock %}

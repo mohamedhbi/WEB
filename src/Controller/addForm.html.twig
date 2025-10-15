@@ -1,0 +1,9 @@
+<h1>Add a new Author</h1>
+
+{{ form_start(form) }}
+    {{ form_row(form.username) }}
+    {{ form_row(form.email) }}
+    <button type="submit">Save</button>
+
+    <a href="{{ path('showAll')}}">retour au tableau showAll</a>
+{{ form_end(form) }}

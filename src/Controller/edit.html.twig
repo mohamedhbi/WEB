@@ -1,0 +1,7 @@
+<h1>Modifier l'auteur : {{ author.username }}</h1>
+
+{{ form_start(form) }}
+    {{ form_row(form.username) }}
+    {{ form_row(form.email) }}
+    <button type="submit">Enregistrer les modifications</button>
+{{ form_end(form) }}
